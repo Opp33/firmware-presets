@@ -139,6 +139,7 @@
     "category": [
       "MODES",
       "OSD",
+      "RATES",
       "RC_LINK"
     ],
     "author": [
@@ -170,6 +171,18 @@
       "status": "COMMUNITY",
       "author": "Opp33",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/generic/rates/default-rates.txt",
+      "hash": "aaf3fc0d1d526a4c70f47b5d358090e1ab3c35e98b781fd38ad4a06d9ffc9958",
+      "title": "Opp33 Default Rates",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "author": "Opp33",
+      "priority": 10000
     },
     {
       "fullPath": "presets/generic/rc_link/default-rx-900mhz.txt",
