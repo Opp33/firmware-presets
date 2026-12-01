@@ -10,6 +10,6 @@
 feature TELEMETRY
 
 # Parametri RC Smoothing / Feedforward (dal profile 0)
-set feedforward_smooth_factor = 40
+set feedforward_smooth_factor = 30
 
 save
