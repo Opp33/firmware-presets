@@ -1,0 +1,54 @@
+#$ TITLE: Opp33 Custom OSD
+#$ FIRMWARE_VERSION: 2026.6.2
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+
+#$ AUTHOR: Opp33
+#$ DESCRIPTION: Configurazione OSD analogica personalizzata con scelta tra PAL/NTSC e allarme capacità batteria.
+
+# Attivazione OSD
+feature OSD
+
+#$ OPTION_GROUP BEGIN: Sistema Video Analogico
+#$ OPTION BEGIN (UNCHECKED): PAL (EU)
+set vcd_video_system = PAL
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): NTSC (US)
+set vcd_video_system = NTSC
+#$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: Capacita Batteria (Allarme mAh)
+#$ OPTION BEGIN (UNCHECKED): 850 mAh
+set osd_cap_alarm = 850
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): 1100 mAh
+set osd_cap_alarm = 1100
+#$ OPTION END
+#$ OPTION BEGIN (CHECKED): 1300 mAh (Default)
+set osd_cap_alarm = 1300
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): 1500 mAh
+set osd_cap_alarm = 1500
+#$ OPTION END
+#$ OPTION_GROUP END
+
+# Allarmi e Timer
+set osd_warn_bitmask = 421887
+set osd_rssi_dbm_alarm = -100
+set osd_alt_alarm = 120
+set osd_tim2 = 1281
+
+# Posizionamento Elementi
+set osd_link_quality_pos = 14732
+set osd_rssi_dbm_pos = 14700
+set osd_tim_2_pos = 14725
+set osd_flymode_pos = 14373
+set osd_vtx_channel_pos = 14379
+set osd_crosshairs_pos = 14541
+set osd_pilot_name_pos = 14388
+set osd_warnings_pos = 14601
+set osd_avg_cell_voltage_pos = 14739
+
+# Statistiche Post-Volo
+set osd_stat_bitmask = 14126
