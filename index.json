@@ -137,6 +137,7 @@
       "2025.12"
     ],
     "category": [
+      "FILTERS",
       "MODES",
       "OSD",
       "RATES",
@@ -148,6 +149,18 @@
     "keywords": []
   },
   "presets": [
+    {
+      "fullPath": "presets/generic/filters/bidirectional-default-filters.txt",
+      "hash": "b8f6a1040f877714fde153a406ae7b4cfdd9480ccb22b4ea417d5134677834f0",
+      "title": "Opp33 Default Bidirectional Filters",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "author": "Opp33",
+      "priority": 100
+    },
     {
       "fullPath": "presets/generic/modes/default-modes.txt",
       "hash": "8f37e89e95802eb64af6738f95fa2dd16e9cbab8edcb7923c9d8ae27510421a1",
