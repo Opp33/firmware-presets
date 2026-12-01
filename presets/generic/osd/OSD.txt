@@ -1,5 +1,4 @@
-#$ TITLE: AcroBoy Custom OSD (Analog)
-#$ FIRMWARE_VERSION: 4.5
+#$ TITLE: Opp33's Custom OSD
 #$ CATEGORY: OSD
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: osd, analog, pal, ntsc, opp33
