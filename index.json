@@ -134,12 +134,12 @@
   },
   "uniqueValues": {
     "firmware_version": [
-      "2025.12",
-      "2026.6.2"
+      "2025.12"
     ],
     "category": [
       "MODES",
-      "OSD"
+      "OSD",
+      "RC_LINK"
     ],
     "author": [
       "Opp33"
@@ -149,7 +149,7 @@
   "presets": [
     {
       "fullPath": "presets/generic/modes/default-modes.txt",
-      "hash": "45c0db75f5a419ad3209aef07db272af35b5664e80879e03ec7aa923b07003cc",
+      "hash": "8f37e89e95802eb64af6738f95fa2dd16e9cbab8edcb7923c9d8ae27510421a1",
       "title": "Opp33 Default Modes",
       "firmware_version": [
         "2025.12"
@@ -161,15 +161,27 @@
     },
     {
       "fullPath": "presets/generic/osd/default-osd.txt",
-      "hash": "c72d1fb6307f42c157e58e767a0999b5eebc729397eb5ee2150fee66c2d1c943",
-      "title": "Opp33 Custom OSD",
+      "hash": "7eafb65816608d095ed07faf8a4388b09db939defe774c3522e3a16d475b95d5",
+      "title": "Opp33 Default OSD",
       "firmware_version": [
-        "2026.6.2"
+        "2025.12"
       ],
       "category": "OSD",
       "status": "COMMUNITY",
       "author": "Opp33",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/generic/rc_link/default-rx-900mhz.txt",
+      "hash": "d9f88297f00ab4dd9576c88c0c52271fead37c461c243144cf619dc1afaafecb",
+      "title": "AcroBoy - Configurazione Receiver",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "RC_LINK",
+      "status": "COMMUNITY",
+      "author": "Opp33",
+      "priority": 10000000000
     }
   ]
 }

@@ -2,8 +2,8 @@
 #$ FIRMWARE_VERSION: 2025.12
 #$ CATEGORY: MODES
 #$ STATUS: COMMUNITY
-#$ AUTHOR: Opp33
 
+#$ AUTHOR: Opp33
 # Disabilita Airmode permanente per gestirlo via switch
 feature -AIRMODE
 

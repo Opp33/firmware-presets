@@ -1,0 +1,15 @@
+#$ TITLE: AcroBoy - Configurazione Receiver
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: RC_LINK
+#$ STATUS: COMMUNITY
+
+#$ AUTHOR: Opp33
+#$ DESCRIPTION: Preset per la sezione Receiver estratto dal backup di AcroBoy (Serial RX su UART1, Telemetria attiva e Feedforward Smoothness).
+
+# Abilita Telemetria
+feature TELEMETRY
+
+# Parametri RC Smoothing / Feedforward (dal profile 0)
+set feedforward_smooth_factor = 30
+
+save
