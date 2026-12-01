@@ -151,7 +151,7 @@
   "presets": [
     {
       "fullPath": "presets/generic/filters/bidirectional-default-filters.txt",
-      "hash": "b8f6a1040f877714fde153a406ae7b4cfdd9480ccb22b4ea417d5134677834f0",
+      "hash": "d6a7b2aea892aa8dee4e0796fc67d291ccc5fd71569c8c5586969a88af75a008",
       "title": "Opp33 Default Bidirectional Filters",
       "firmware_version": [
         "2025.12"
