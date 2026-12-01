@@ -174,10 +174,9 @@
     },
     {
       "fullPath": "presets/osd/OSD.txt",
-      "hash": "bc7c19a00d2952605ee990660da6c87f374ea4ba76ed4550f45cabdd68ee1009",
-      "title": "AcroBoy Custom OSD (Analog)",
+      "hash": "2e415ab9fb78e89db857ecca8e7e01d0e06a506a197b2048e1a61b30767ddd44",
+      "title": "Opp33's Custom OSD",
       "firmware_version": [
-        "4.5",
         "2025.12"
       ],
       "category": "OSD",
