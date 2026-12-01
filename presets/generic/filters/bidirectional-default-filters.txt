@@ -20,4 +20,5 @@ set dterm_lpf2_static_hz = 180
 
 # Ripristina profile 0 e salva
 profile 0
+
 save
