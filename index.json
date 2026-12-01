@@ -134,7 +134,7 @@
   },
   "uniqueValues": {
     "firmware_version": [
-      "4.5"
+      "2026.6.2"
     ],
     "category": [
       "OSD"
@@ -142,31 +142,30 @@
     "author": [
       "Opp33"
     ],
-    "keywords": [
-      "analog",
-      "ntsc",
-      "opp33",
-      "osd",
-      "pal"
-    ]
+    "keywords": []
   },
   "presets": [
     {
-      "fullPath": "presets/generic/osd/OSD.txt",
-      "hash": "740bca7ecf4d628e90ed2f61648e6c90bf884a5956425b101257ff30b69a8bb7",
-      "title": "AcroBoy Custom OSD (Analog)",
+      "fullPath": "presets/generic/osd/Default OSD.txt",
+      "hash": "c72d1fb6307f42c157e58e767a0999b5eebc729397eb5ee2150fee66c2d1c943",
+      "title": "Opp33 Custom OSD",
       "firmware_version": [
-        "4.5"
+        "2026.6.2"
       ],
       "category": "OSD",
       "status": "COMMUNITY",
-      "keywords": [
-        "osd",
-        "analog",
-        "pal",
-        "ntsc",
-        "opp33"
+      "author": "Opp33",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/generic/osd/OSD.txt",
+      "hash": "c72d1fb6307f42c157e58e767a0999b5eebc729397eb5ee2150fee66c2d1c943",
+      "title": "Opp33 Custom OSD",
+      "firmware_version": [
+        "2026.6.2"
       ],
+      "category": "OSD",
+      "status": "COMMUNITY",
       "author": "Opp33",
       "priority": 0
     }
