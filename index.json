@@ -171,6 +171,26 @@
       ],
       "author": "Opp33",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/osd/OSD.txt",
+      "hash": "bc7c19a00d2952605ee990660da6c87f374ea4ba76ed4550f45cabdd68ee1009",
+      "title": "AcroBoy Custom OSD (Analog)",
+      "firmware_version": [
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "osd",
+        "analog",
+        "pal",
+        "ntsc",
+        "opp33"
+      ],
+      "author": "Opp33",
+      "priority": 0
     }
   ]
 }
