@@ -134,9 +134,11 @@
   },
   "uniqueValues": {
     "firmware_version": [
+      "2025.12",
       "2026.6.2"
     ],
     "category": [
+      "MODES",
       "OSD"
     ],
     "author": [
@@ -145,6 +147,18 @@
     "keywords": []
   },
   "presets": [
+    {
+      "fullPath": "presets/generic/modes/default-modes.txt",
+      "hash": "45c0db75f5a419ad3209aef07db272af35b5664e80879e03ec7aa923b07003cc",
+      "title": "Opp33 Default Modes",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "MODES",
+      "status": "COMMUNITY",
+      "author": "Opp33",
+      "priority": 0
+    },
     {
       "fullPath": "presets/generic/osd/Default OSD.txt",
       "hash": "c72d1fb6307f42c157e58e767a0999b5eebc729397eb5ee2150fee66c2d1c943",
