@@ -186,7 +186,7 @@
     },
     {
       "fullPath": "presets/generic/rc_link/default-rx-900mhz.txt",
-      "hash": "c8a5b10c222ac4cd07b798a13cb062a26a1cc70e1727b331b940f1ad96b867d2",
+      "hash": "afc6d32dc1e540a5d8b7b301c0785e84acdd59414fbec98cec3fd7c2662e0e70",
       "title": "Opp33 ELRS 900MHz Receiver",
       "firmware_version": [
         "2025.12"
