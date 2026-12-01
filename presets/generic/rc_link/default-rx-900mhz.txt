@@ -1,4 +1,4 @@
-#$ TITLE: AcroBoy - Configurazione Receiver
+#$ TITLE: Opp33 ELRS 900MHz Receiver
 #$ FIRMWARE_VERSION: 2025.12
 #$ CATEGORY: RC_LINK
 #$ STATUS: COMMUNITY

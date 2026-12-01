@@ -173,8 +173,8 @@
     },
     {
       "fullPath": "presets/generic/rc_link/default-rx-900mhz.txt",
-      "hash": "d9f88297f00ab4dd9576c88c0c52271fead37c461c243144cf619dc1afaafecb",
-      "title": "AcroBoy - Configurazione Receiver",
+      "hash": "c8a5b10c222ac4cd07b798a13cb062a26a1cc70e1727b331b940f1ad96b867d2",
+      "title": "Opp33 ELRS 900MHz Receiver",
       "firmware_version": [
         "2025.12"
       ],
