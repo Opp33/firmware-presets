@@ -1,6 +1,8 @@
-#$ TITLE: Opp33's Custom OSD
+#$ TITLE: Opp33 Custom OSD
+#$ FIRMWARE_VERSION: Generic
 #$ CATEGORY: OSD
 #$ STATUS: COMMUNITY
+
 #$ KEYWORDS: osd, analog, pal, ntsc, opp33
 #$ AUTHOR: Opp33
 #$ DESCRIPTION: Configurazione OSD analogica personalizzata con scelta tra PAL/NTSC e allarme capacità batteria.
