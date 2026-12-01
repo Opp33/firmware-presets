@@ -5,6 +5,10 @@
 
 #$ AUTHOR: Opp33
 #$ DESCRIPTION: Preset per i filtri Gyro e D-term
+
+# Attivazione Bidirectional DShot
+set dshot_bidir = ON
+
 # Filtri Gyro (Master)
 set gyro_lpf1_static_hz = 0
 set gyro_lpf2_static_hz = 700
@@ -20,5 +24,4 @@ set dterm_lpf2_static_hz = 180
 
 # Ripristina profile 0 e salva
 profile 0
-
 save
