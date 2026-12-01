@@ -1,5 +1,5 @@
-#$ TITLE: Opp33's Custom OSD
-#$ FIRMWARE_VERSION: 2025.12
+#$ TITLE: AcroBoy Custom OSD (Analog)
+#$ FIRMWARE_VERSION: 4.5
 #$ CATEGORY: OSD
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: osd, analog, pal, ntsc, opp33
@@ -9,37 +9,29 @@
 # Attivazione OSD
 feature OSD
 
-# --- OPZIONI SELEZIONABILI ---
-
 #$ OPTION_GROUP BEGIN: Sistema Video Analogico
-    #$ OPTION BEGIN (UNCHECKED): PAL (EU)
-        set vcd_video_system = PAL
-    #$ OPTION END
-
-    #$ OPTION BEGIN (UNCHECKED): NTSC (US)
-        set vcd_video_system = NTSC
-    #$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): PAL (EU)
+set vcd_video_system = PAL
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): NTSC (US)
+set vcd_video_system = NTSC
+#$ OPTION END
 #$ OPTION_GROUP END
 
-#$ OPTION_GROUP BEGIN: Capacità Batteria (Allarme mAh)
-    #$ OPTION BEGIN (UNCHECKED): 850 mAh
-        set osd_cap_alarm = 850
-    #$ OPTION END
-
-    #$ OPTION BEGIN (UNCHECKED): 1100 mAh
-        set osd_cap_alarm = 1100
-    #$ OPTION END
-
-    #$ OPTION BEGIN (CHECKED): 1300 mAh (Default)
-        set osd_cap_alarm = 1300
-    #$ OPTION END
-
-    #$ OPTION BEGIN (UNCHECKED): 1500 mAh
-        set osd_cap_alarm = 1500
-    #$ OPTION END
+#$ OPTION_GROUP BEGIN: Capacita Batteria (Allarme mAh)
+#$ OPTION BEGIN (UNCHECKED): 850 mAh
+set osd_cap_alarm = 850
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): 1100 mAh
+set osd_cap_alarm = 1100
+#$ OPTION END
+#$ OPTION BEGIN (CHECKED): 1300 mAh (Default)
+set osd_cap_alarm = 1300
+#$ OPTION END
+#$ OPTION BEGIN (UNCHECKED): 1500 mAh
+set osd_cap_alarm = 1500
+#$ OPTION END
 #$ OPTION_GROUP END
-
-# --- IMPOSTAZIONI FISSE OSD ---
 
 # Allarmi e Timer
 set osd_warn_bitmask = 421887
